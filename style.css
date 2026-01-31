@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=League+Gothic&family=Poiret+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+    --main-color: rgb(138, 138, 138);
+    --black: rgb(20, 20, 20);
+    --br: black;
+    --border: 0.1rem solid rgb(161, 161, 161);
+    font-size: 10px;
+    
+
+
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: var(--br);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color: rgba(0, 0, 0, 0.849);
+    backdrop-filter: blur(8px);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: auto;
+    max-width: 1200PX;
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+
+}
+
+.tabela a{
+    font-family: "Poppins", sans-serif;
+    color: white;
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    position: relative;
+
+}
+.tabela a::after{
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: 0.5s ease-in-out;
+}
+
+.tabela a:hover::after{
+    width: 100%;
+    
+}
+
+#logo {
+    margin: 1rem;
+    cursor: pointer;
+    
+}
+.logo img:hover {
+     width: 84px;
+     height: 75px;
+
+}
+ .btn{
+    background-color: rgb(184, 100, 45);
+    color: white;
+    height: 30px;
+    margin-top: 1.5rem;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    display: inline-block;
+    border-radius: 20px;
+    
+ }
+ .btn:hover{
+    letter-spacing: 0.1rem;
+ }
+
+
+.home-container{
+    background: url(/imgcafeteria/home-img.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+.home-container section{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    transform: translateX(-1rem);
+    transform: translateY(-2rem)
+}
+
+.content{
+    max-width: 100rem;
+    
+    h1{
+        color: white;
+        font-size: 6rem;
+        font-family: "Poppins", sans-serif;
+
+    }
+    p{
+        color: white;
+        font-size: 2.5rem;
+        font-weight: 140;
+        line-height: 1.8;
+        padding: 1rem;
+
+    }
+}
+
+.title{
+    font-size: 5rem;
+    color: rgb(190, 106, 49);
+    text-align: center;
+    margin: 2rem;
+}
+.title span{
+    color: white;
+    
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    background-color: rgb(37, 37, 37);
+    gap: 1.5rem;
+
+    h3{
+        font-size: 2.7rem;
+        color: white;
+    }
+    p{
+        
+        
+        font-size: 2rem;
+        padding: 1rem  0;
+        line-height: 1.8;
+        font-weight: 120px;
+    }
+   
+   
+}
+
+.nossomenu{
+    color: white;
+    font-size: 5rem;
+    text-align: center;
+}
+.nossomenu span{
+    color: rgb(190, 106, 49);
+
+}
+.box-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+        gap: 1.5rem;
+        
+
+}
+.box{
+        text-align: center;
+        border: var(--border);
+        padding: 5rem;
+        cursor: pointer;
+}
+.box img{
+        height: 10rem;
+}
+.box h3{
+        color: white;
+        font-size: 2rem;
+        padding: 2rem 0;
+}
+.box .price{
+    color: white;
+    font-size: 2.5rem;
+    padding: 0.5rem 0;
+
+    
+}
+.price span{
+    font-size: 2rem;
+    text-decoration: line-through;
+    font-weight: lighter;
+
+}
+.box:hover{
+    background-color: white;
+
+}
+.box:hover>*{
+    color:black
+
+}
+.box-client{
+    display: flex;
+    
+}
+
+
+.box-depoimento{
+    color: white;
+}
+.review{
+    margin-top: 3rem;
+    margin-bottom: 6rem;
+    
+
+}
+.box-depoimento{
+    border: 1px solid white;
+    height: 620px;
+   text-align: center;
+   padding: 3rem 2rem;
+
+    
+    
+}
+.box-depoimento p{
+    font-size: 1.8rem;
+    padding: 2rem 0;
+    line-height: 1.8;
+}
+.box-depoimento h3{
+    font-size: 3rem;
+    margin-top: 10px;
+}
+.add{
+    width: 1000px;
+    height: 600px;
+    margin-bottom: 4rem;
+}
+.add iframe{
+    width: 100%;
+    height: 100%;
+    top: 2rem;
+    
+}
+.footer{
+   text-align: center;
+    
+}
+.footer .redes{
+    padding: 1rem 0;
+    margin-top: 4rem;
+
+}
+.footer .redes img{
+    margin: 0.3rem;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 1rem;
+
+}
+.footer .redes img:hover{
+    background-color:rgb(190, 106, 49) ;
+}
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .row .container-img img {
+        width: 100%;
+    }
+}
